@@ -17,7 +17,7 @@ function Contact() {
                                 <Link className="nav-link fs-5 mx-2" to="/">Home</Link>
                             </li>
                             <li className="nav-item">
-                                <Link className="nav-link fs-5 mx-2" to="/Faqs">Faqs</Link>
+                                <Link className="nav-link fs-5 mx-2" to="/Faqs~">Faqs</Link>
                             </li>
                             <li className="nav-item">
                                 <Link className="nav-link fs-5 mx-2" to="/">Blog</Link>
